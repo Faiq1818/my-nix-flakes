@@ -7,6 +7,7 @@
         gopls.enable = true;
         ts_ls.enable = true;
         html.enable = true;
+        cssls.enable = true;
         tailwindcss.enable = true;
         nil_ls.enable = true;
         basedpyright.enable = true;
