@@ -10,13 +10,14 @@
         cssls.enable = true;
         tailwindcss.enable = true;
         nil_ls.enable = true;
-        basedpyright.enable = true;
+        ty.enable = true;
         vue_ls.enable = true;
         lua_ls.enable = true;
         postgres_lsp.enable = true;
         yamlls.enable = true;
         jsonls.enable = true;
         jdtls.enable = true;
+        texlab.enable = true;
       };
       keymaps = {
         diagnostic = {
