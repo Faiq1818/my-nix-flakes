@@ -2,7 +2,7 @@
   plugins = {
     lsp = {
       enable = true;
-      inlayHints = true;
+      inlayHints = false;
       servers = {
         gopls.enable = true;
         ts_ls.enable = true;
@@ -18,6 +18,7 @@
         jsonls.enable = true;
         jdtls.enable = true;
         texlab.enable = true;
+        rust_analyzer.enable = true;
       };
       keymaps = {
         diagnostic = {
@@ -29,6 +30,8 @@
           "<leader>lh" = "hover";
           "<leader>lf" = "format";
           "<leader>lr" = "references";
+          "<leader>lR" = "rename";
+          "<leader>la" = "code_action";
           "<leader>ld" = "definition";
           "<leader>li" = "implementation";
           "<leader>lt" = "type_definition";
@@ -36,4 +39,20 @@
       };
     };
   };
+
+  keymaps = [
+    {
+      mode = "n";
+      key = "<leader>lj";
+      action.__raw = ''
+        function()
+          vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
+        end
+      '';
+      options = {
+        silent = true;
+        desc = "Toggle Inlay Hints";
+      };
+    }
+  ];
 }

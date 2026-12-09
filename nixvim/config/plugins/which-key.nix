@@ -15,6 +15,11 @@
           proxy = "<C-w>";
         }
         {
+          __unkeyed-1 = "<leader>l";
+          group = "LSP";
+          icon = " ";
+        }
+        {
           __unkeyed-1 = "<leader>e";
           __unkeyed-2 = "<cmd>Neotree position=right<CR>";
           desc = "Explore";

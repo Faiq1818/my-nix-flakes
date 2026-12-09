@@ -17,6 +17,7 @@
     ./plugins/telescope.nix
     ./plugins/leetcode.nix
     ./plugins/gitsigns.nix
+    ./plugins/fidget.nix
 
     # snippets
     ./plugins/luasnip.nix

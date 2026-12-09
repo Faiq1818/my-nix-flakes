@@ -18,4 +18,27 @@
       };
     };
   };
+
+  lsp.servers = {
+    kotlin_lsp = {
+      config = {
+        cmd = [
+          "kotlin-lsp"
+          "--stdio"
+        ];
+        filetypes = [
+          "kotlin"
+        ];
+        root_markers = [
+          "settings.gradle.kts"
+          "settings.gradle"
+          "build.gradle.kts"
+          "build.gradle"
+          "pom.xml"
+          ".git"
+        ];
+      };
+      enable = true;
+    };
+  };
 }
